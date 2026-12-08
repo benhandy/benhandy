@@ -1,4 +1,4 @@
-# Ben Handy
+# Benjamin Handy
 
 **Business Systems & AI Platform Specialist at AKAM · New York, NY**
 
