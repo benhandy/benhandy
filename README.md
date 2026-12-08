@@ -2,7 +2,7 @@
 
 **Business Systems & AI Platform Specialist at AKAM · New York, NY**
 
-Hi, I'm Ben Handy (Benjamin Handy), based in New York, NY. I work with teams to scope, build, and deliver enterprise systems, data pipelines, and automation workflows. 
+Hi, I'm Ben Handy (Benjamin Handy), based in New York, NY. I work with teams to scope, build, and deliver enterprise software, AI development, and automation workflows. 
 
 ## Selected projects
 
