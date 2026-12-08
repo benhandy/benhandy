@@ -1,16 +1,36 @@
-## Hi there 👋
+# Ben Handy
 
-<!--
-**benhandy/benhandy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Business Systems & AI Platform Specialist at AKAM · New York, NY**
 
-Here are some ideas to get you started:
+I'm Ben Handy (Benjamin Handy), based in New York, NY. I work with teams to scope, build, and deliver enterprise systems, data pipelines, and automation workflows. This profile collects selected projects and technical notes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical areas
+
+- Python, SQL, and TypeScript
+- Data pipelines, ETL, batch processing, and API integrations
+- Enterprise systems and workflow automation
+- AWS and Apache Airflow
+
+## Selected projects
+
+### [Tagflow](https://github.com/benhandy/tagflow)
+
+A document annotation application for preparing machine-learning training data, with project and review workflows.
+
+### [ChatGPT Usage Forecast](https://github.com/benhandy/chatgpt-usage-forecast)
+
+A Python tool that forecasts workspace credit usage and estimates projected overage, cost, and remaining daily budget.
+
+### [Workflow](https://github.com/benhandy/workflow)
+
+Data analysis notebooks, including API data collection and batch processing.
+
+## Background
+
+- Business Systems & AI Platform Specialist at AKAM
+- Founder of Deep Equity AI
+- Equity research experience at Petro Lotus Analytics
+
+## Website
+
+[benhandy.me](https://benhandy.me/) · [GitHub](https://github.com/benhandy)
