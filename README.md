@@ -2,14 +2,7 @@
 
 **Business Systems & AI Platform Specialist at AKAM · New York, NY**
 
-I'm Ben Handy (Benjamin Handy), based in New York, NY. I work with teams to scope, build, and deliver enterprise systems, data pipelines, and automation workflows. This profile collects selected projects and technical notes.
-
-## Technical areas
-
-- Python, SQL, and TypeScript
-- Data pipelines, ETL, batch processing, and API integrations
-- Enterprise systems and workflow automation
-- AWS and Apache Airflow
+I'm Ben Handy (Benjamin Handy), based in New York, NY. I work with teams to scope, build, and deliver enterprise systems, data pipelines, and automation workflows. 
 
 ## Selected projects
 
