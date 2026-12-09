@@ -1,7 +1,7 @@
 # Benjamin Handy
 
 
-Hi, I'm Ben Handy (Benjamin Handy), based in New York, NY. I work with teams to scope, build, and deliver enterprise software, AI development, and automation workflows. 
+Hi, I’m Ben. I work with teams to figure out where AI can help, then build and roll out tools that fit how they work. I share selected projects and technical notes here.
 
 ## Selected projects
 
