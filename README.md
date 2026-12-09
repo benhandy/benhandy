@@ -21,7 +21,7 @@ Messing around with data.
 
 - Business Systems & AI Platform Specialist at AKAM
 - Founder of Deep Equity AI
-- Equity research experience at Petro Lotus Analytics
+- Equity Research Associate at Petro Lotus Analytics
 
 ## Website
 
