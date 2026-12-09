@@ -7,11 +7,11 @@ Hi, I’m Ben
 
 ### [Tagflow](https://github.com/benhandy/tagflow)
 
-A document annotation application for preparing machine-learning training data, with project and review workflows.
+A document annotation app for preparing machine-learning training data.
 
 ### [ChatGPT Usage Forecast](https://github.com/benhandy/chatgpt-usage-forecast)
 
-A Python tool that forecasts workspace credit usage and estimates projected overage, cost, and remaining daily budget.
+A Python tool that forecasts enterprise spend for ChatGPT.
 
 ### [Workflow](https://github.com/benhandy/workflow)
 
