@@ -1,7 +1,7 @@
 # Benjamin Handy
 
 
-Hi, I’m Ben.
+Hi, I’m Ben
 
 ## Selected projects
 
