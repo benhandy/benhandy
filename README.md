@@ -1,7 +1,7 @@
 # Benjamin Handy
 
 
-Hi, I’m Ben. I work with teams to figure out where AI can help, then build and roll out tools that fit how they work. I share selected projects and technical notes here.
+Hi, I’m Ben.
 
 ## Selected projects
 
