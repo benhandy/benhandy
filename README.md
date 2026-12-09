@@ -11,7 +11,7 @@ A document annotation app for preparing machine-learning training data.
 
 ### [ChatGPT Usage Forecast](https://github.com/benhandy/chatgpt-usage-forecast)
 
-A Python tool that forecasts enterprise spend for ChatGPT.
+A Python tool that forecasts enterprise spend for LLMs.
 
 ### [Workflow](https://github.com/benhandy/workflow)
 
