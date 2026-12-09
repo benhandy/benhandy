@@ -15,7 +15,7 @@ A Python tool that forecasts enterprise spend for LLMs.
 
 ### [Workflow](https://github.com/benhandy/workflow)
 
-Data analysis notebooks, including API data collection and batch processing.
+Messing around with data.
 
 ## Background
 
