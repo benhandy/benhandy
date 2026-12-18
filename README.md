@@ -5,7 +5,7 @@ Hi, I’m Ben
 
 ## Selected projects
 
-### [Tagflow](https://github.com/benhandy/tagflow)
+### [tagflow](https://github.com/benhandy/tagflow)
 
 A document annotation app for preparing machine-learning training data.
 
