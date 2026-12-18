@@ -13,7 +13,7 @@ A document annotation app for preparing machine-learning training data.
 
 A Python tool that forecasts enterprise spend for LLMs.
 
-### [Workflow](https://github.com/benhandy/workflow)
+### [workflow](https://github.com/benhandy/workflow)
 
 Messing around with data.
 
