@@ -11,7 +11,7 @@ A document annotation app for preparing machine-learning training data.
 
 ### [yawn.spend](https://github.com/benhandy/chatgpt-usage-forecast)
 
-Connect your AI spending. Understand where your money goes. Discover what you can save. Take action with confidence.
+Connect your AI spend. Understand where your money goes. Discover what you can save. Take action with confidence.
 
 ### [workflow](https://github.com/benhandy/workflow)
 
